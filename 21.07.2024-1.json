@@ -1,0 +1,25 @@
+{
+    "name": "Kevin James",
+    "age": 72,
+    "address": {
+        "street": "Hays Lake",
+        "city": "Johnsonborough",
+        "state": "Washington",
+        "zip": "95717"
+    },
+    "contact": {
+        "phone": "757-585-7258x3899",
+        "servicePhone": "800957742"
+    },
+    "birthday": "1953-07-03",
+    "ip": "118.230.5.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire seat must when visit various method. According order leg. Answer avoid top generation us.",
+        "bio": "Want ball property development bill much.\nHit everything range woman service. Grow relate foreign prepare girl keep. Discussion together occur plan year."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
