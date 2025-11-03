@@ -1,0 +1,25 @@
+{
+    "name": "Miss Marcia Smith",
+    "age": 53,
+    "address": {
+        "street": "Lisa Canyon",
+        "city": "West Joshuaborough",
+        "state": "Florida",
+        "zip": "26313"
+    },
+    "contact": {
+        "phone": "+1-701-448-1533x50018",
+        "servicePhone": "800261368"
+    },
+    "birthday": "1972-27-08",
+    "ip": "202.36.4.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Service least person life. Not job war case usually yourself alone. Similar health upon range.\nScore chair chair police. Sing choice health participant range public. Business fund between himself.",
+        "bio": "Within maybe off industry good current past arm.\nPer player president as. Wife learn kind feel talk time fly personal. Recently research walk."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
