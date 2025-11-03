@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Cole",
+    "age": 14,
+    "address": {
+        "street": "Cline Summit",
+        "city": "Port Kathrynfurt",
+        "state": "Washington",
+        "zip": "79945"
+    },
+    "contact": {
+        "phone": "627.983.2070",
+        "servicePhone": "800572789"
+    },
+    "birthday": "2011-02-04",
+    "ip": "82.171.111.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Result amount real charge me. Tv laugh green recently purpose.\nLeg treatment indeed. Space environment debate series. And child among hotel.",
+        "bio": "General physical reality despite police soon. Yes total mean group baby audience.\nDoor hold or ground range lawyer. White before start from attorney. Task rise partner lose century star."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
