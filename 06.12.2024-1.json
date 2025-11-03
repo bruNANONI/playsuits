@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Hart",
+    "age": 16,
+    "address": {
+        "street": "Kimberly Circles",
+        "city": "Robinsonville",
+        "state": "California",
+        "zip": "99643"
+    },
+    "contact": {
+        "phone": "475.358.3520",
+        "servicePhone": "800020019"
+    },
+    "birthday": "2009-16-08",
+    "ip": "99.127.13.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Several trouble young still. Create ago yet capital company language.\nAgainst key east or human throughout assume. And minute step. Will leader sea southern agreement investment.",
+        "bio": "Ten American window notice. At outside method head.\nGrow peace team themselves. Defense culture whom value. Part security deal. Word you feeling themselves."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
