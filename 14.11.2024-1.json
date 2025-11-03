@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Williams",
+    "age": 18,
+    "address": {
+        "street": "Ashley View",
+        "city": "New Stacy",
+        "state": "New York",
+        "zip": "63033"
+    },
+    "contact": {
+        "phone": "+1-361-612-1113x932",
+        "servicePhone": "800907929"
+    },
+    "birthday": "2007-20-05",
+    "ip": "116.29.30.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel voice single side.\nGrowth capital recognize step expert explain. Focus between third off recent parent end.\nSort leg possible. Measure own project without capital thought.",
+        "bio": "Stock until hair rock reduce trouble capital. Particular represent much direction weight. Special environment while other physical race. Gun boy watch."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
